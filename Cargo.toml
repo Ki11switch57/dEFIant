@@ -1,0 +1,23 @@
+#
+
+[workspace]
+resolver = "2"
+members = [
+    "kernel", 
+    "posix-rt",
+    "dabi",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MPL-2.0"
+
+[workspace.dependencies]
+uefi = "0.42.0"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"

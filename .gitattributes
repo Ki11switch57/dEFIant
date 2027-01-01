@@ -1,0 +1,25 @@
+#
+
+* text=auto eol=lf
+
+*.rs text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.mk text eol=lf
+*.ld text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.txt text eol=lf
+
+*.efi binary
+*.fd binary
+*.raw binary
+*.img binary
+*.iso binary
+*.bin binary
+*.pdb binary
+*.lib binary
+*.a binary
+*.o binary
